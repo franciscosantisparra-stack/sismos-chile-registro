@@ -13,6 +13,12 @@
       "forecast": "2026-11/forecast.json",
       "sha256": "d14f99ab0ae0f677bff69ddc74b7fe82669613ac014f68bd4784bc2440b50552",
       "ots": "2026-11/forecast.json.ots"
+    },
+    {
+      "month": "2026-12",
+      "forecast": "2026-12/forecast.json",
+      "sha256": "aefa697891d0350fec51b5b718aed2b69a0f34bceb294dc340f94eef090c6470",
+      "ots": "2026-12/forecast.json.ots"
     }
   ]
 }
